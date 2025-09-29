@@ -2,7 +2,7 @@
 FROM node:18-alpine
 
 # Set the working directory in the container
-WORKDIR /usr/src/app
+WORKDIR /app/web-app-test
 
 # Copy package.json and package-lock.json to the working directory
 # to install dependencies
